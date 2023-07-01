@@ -62,4 +62,3 @@ A: Yes, user-centred design can be applied to any type of writing that is intend
 User-centred design in technical writing is all about putting the user at the center of the design process. By understanding who your users are and what they need to accomplish, you can create documents that are clear, concise, and easy to use. Use plain language, headings, subheadings, illustrations, and examples to make your documents more accessible and engaging. Test your documents with users to ensure that they meet their needs and expectations. By following these principles, you can create technical documents that effectively communicate complex information to non-expert users.
 
 
-If you enjoyed what you just read, or you have suggestions, send feedback to [tobikomolafe95@gmail.com](mailto:tobikomolafe95@gmail.com)
